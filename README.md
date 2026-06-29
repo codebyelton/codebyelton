@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?pause=1000&color=FFFFFF&width=700&lines=🦀+Passionate+about+Backend+Development;📚+Currently+learning+Rust+and+C%23;🚀+Building+my+journey+as+a+Backend+Developer;💬+Portuguese+%7C+Learning+English;🇧🇷+Pernambuco,+Brazil"
+    src="https://readme-typing-svg.demolab.com?pause=1000&color=FFFFFF&width=700&lines=%F0%9F%A6%80+Passionate+about+Backend+Development;%F0%9F%93%9A+Currently+learning+Rust+and+C%23;%F0%9F%9A%80+Building+my+journey+as+a+Backend+Developer;%F0%9F%92%AC+Portuguese+%7C+Learning+English;%F0%9F%87%A7%F0%9F%87%B7+Pernambuco%2C+Brazil"
     alt="Typing animation"
   />
 </a>
