@@ -1,4 +1,4 @@
-<img width="100%" src="https://i.imgur.com/G3UbtV6.png" alt="Banner" />
+<img width="100%" src="https://i.imgur.com/lNZDiZQ.png" alt="Banner" />
 
 <h1>Hello, World! I'm Elton Vinicius 👋</h1>
 
